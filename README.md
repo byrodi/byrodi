@@ -4,7 +4,7 @@
 
 <!-- latest:start -->
 <p>
-  <a href="https://github.com/byrodi/colonize-it"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/colonize-it-dark.svg"><img src="./assets/cards/colonize-it-light.svg" alt="colonize-it: Coordinate parallel agent tasks and follow progress on a live pixel-art campaign map." width="49%"></picture></a>
+  <a href="https://github.com/byrodi/swarm-it"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/swarm-it-dark.svg"><img src="./assets/cards/swarm-it-light.svg" alt="swarm-it: Coordinate parallel coding sessions and track progress on a live pixel-art map." width="49%"></picture></a>
   <a href="https://github.com/byrodi/wynncard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/wynncard-dark.svg"><img src="./assets/cards/wynncard-light.svg" alt="wynncard: Wynncraft item tooltips rendered as PNG cards with the game&#x27;s own fonts and sprites" width="49%"></picture></a>
   <a href="https://github.com/byrodi/dwarf-builds-drg"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dwarf-builds-drg-dark.svg"><img src="./assets/cards/dwarf-builds-drg-light.svg" alt="dwarf-builds-drg: See your whole team&#x27;s builds in Deep Rock Galactic and share them as build codes." width="49%"></picture></a>
   <a href="https://github.com/byrodi/dance-wheel-drg"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dance-wheel-drg-dark.svg"><img src="./assets/cards/dance-wheel-drg-light.svg" alt="dance-wheel-drg: Deep Rock Galactic mod: every dwarf dance on a wheel, one key away." width="49%"></picture></a>
